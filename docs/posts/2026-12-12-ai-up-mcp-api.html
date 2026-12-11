@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIツール連携で生産性UP！MCP・API連携の実践テクニック | AI・Codex・Claude活用ラボ</title>
+<meta name="description" content="AI自動化を実践する会社員の視点から、Claude CodeとCodexの連携方法を解説します。">
+<!-- AdSense未設定: .env の ADSENSE_CLIENT_ID を設定すると自動で挿入されます -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; line-height: 1.8; }
+  header { margin-bottom: 32px; }
+  header a { text-decoration: none; color: inherit; font-weight: 700; font-size: 1.3rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-left: 4px solid #6366f1; padding-left: 10px; }
+  .meta { color: #888; font-size: 0.9rem; margin-bottom: 1.5em; }
+  .card { display: block; padding: 16px 0; border-bottom: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .card h2 { margin: 0 0 6px; border: none; padding: 0; font-size: 1.15rem; }
+  .card p { margin: 0; color: #666; font-size: 0.95rem; }
+  blockquote { background: #f5f5f7; border-left: 4px solid #6366f1; margin: 1.5em 0; padding: 10px 16px; border-radius: 4px; }
+  pre { background: #1e1e2e; color: #eee; padding: 12px; border-radius: 8px; overflow-x: auto; }
+  code { background: rgba(99,102,241,0.1); padding: 2px 5px; border-radius: 4px; }
+  footer { margin-top: 60px; color: #999; font-size: 0.85rem; text-align: center; }
+</style>
+</head>
+<body>
+<header><a href="../index.html">AI・Codex・Claude活用ラボ</a></header>
+<h1>AIツール連携で生産性UP！MCP・API連携の実践テクニック</h1><div class='meta'>2026-12-12</div><h2>はじめに</h2>
+<p>皆さん、こんにちは。AI自動化ラボの中の人です。会社員としての日々は定時まで忙しく、平日夜と週末の空き時間を活用してAI自動化に取り組んでいます。同じような立場の皆さん、ぜひ参考にしてくださいね。</p>
+<h2>AI自動化の重要性とClaude CodeとCodexの違い</h2>
+<p>会社員として定時まで仕事をこなすことはもちろん大切ですが、それ以上に自分の時間も大切にしたいですね。そんな中、AI自動化ツールが大きな助けとなります。特にClaude CodeとCodexの連携は、生産性を大幅に向上させます。Claude CodeはAnthropic社が開発したAIコーディングツール、一方CodexはOpenAIが提供するツールです。両ツールは全く異なる特長を持っています。</p>
+<h2>MCP（マクロ）連携の実践</h2>
+<h3>MCPの基本</h3>
+<p>Claude Codeで書かれたコードをCodexが解析し、効率的なコードに自動変換するMCP連携は、非常に有用です。この手順は以下の通りです。
+1. <strong>Claude Codeの初期設定</strong><br />
+   開発環境を設定し、Claude Codeのインストールを行います。公式サイトに従ってインストールしてください。
+2. <strong>コードの作成</strong><br />
+   Claude Codeを使用して、必要なコードを書きます。ここでは、Pythonの基本的なコードを作成します。
+3. <strong>Claude CodeとCodexの連携</strong><br />
+<code>claude-code</code> コマンドを使って、Claude Codeで作成したコードをCodexに送信します。Codexは受け取ったコードを解析し、より効率的なコードに変換します。
+   <code>bash
+   claude-code -m "解析して効率的なコードに変換して"</code>
+4. <strong>Codexからの反応</strong><br />
+   Codexが解析した結果を表示します。ここでは、Claude Codeで書かれたコードがCodexによって自動変換されています。</p>
+<h2>API連携の実践</h2>
+<h3>API連携の重要性</h3>
+<p>API連携はClaude CodeとCodexの連携だけでなく、実践的なAI自動化においても非常に重要です。具体的なAPI連携の手順は以下の通りです。
+1. <strong>APIの選定</strong><br />
+   APIの選定は重要なステップです。適切なAPIを選べば、作業効率を大幅に向上させることができます。
+2. <strong>APIのインストール</strong><br />
+   例えば、Pythonの標準ライブラリを使用してAPIをインストールします。
+   <code>bash
+   pip install requests</code>
+3. <strong>APIの利用</strong><br />
+   APIを利用してClaude CodeとCodexの連携を行います。
+   <code>python
+   import requests
+   response = requests.get("https://api.example.com/data")
+   print(response.json())</code>
+4. <strong>Codexによるコード解析</strong><br />
+   APIを用いたコードがClaude CodeとCodexの連携により効率化されます。
+   <code>bash
+   claude-code -m "APIによる自動化を実現する"</code></p>
+<h2>まとめ</h2>
+<p>正直に言うと、Claude CodeとCodexの連携はAI自動化における重要な一歩です。会社員としての日々は忙しいですが、平日は定時後の2時間しか触れないので、その時間を使ってAI自動化を進めることをおすすめします。
+定時で帰って、自動化で稼ぐ。</p>
+<blockquote>
+<p>自社の業務自動化・AI導入のご相談はお気軽にどうぞ → <a href="https://note.com/fire154154154">https://note.com/fire154154154</a></p>
+</blockquote>
+<footer>&copy; AI・Codex・Claude活用ラボ</footer>
+</body>
+</html>
