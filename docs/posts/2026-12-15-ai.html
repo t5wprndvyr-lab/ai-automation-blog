@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI自動化で定時で帰って、自動化で稼ぐ！ | AI・Codex・Claude活用ラボ</title>
+<meta name="description" content="会社員副業の先輩が教えるAI自動化の実践テクニック！効率化と自由時間を手に入れよう。">
+<!-- AdSense未設定: .env の ADSENSE_CLIENT_ID を設定すると自動で挿入されます -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; line-height: 1.8; }
+  header { margin-bottom: 32px; }
+  header a { text-decoration: none; color: inherit; font-weight: 700; font-size: 1.3rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-left: 4px solid #6366f1; padding-left: 10px; }
+  .meta { color: #888; font-size: 0.9rem; margin-bottom: 1.5em; }
+  .card { display: block; padding: 16px 0; border-bottom: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .card h2 { margin: 0 0 6px; border: none; padding: 0; font-size: 1.15rem; }
+  .card p { margin: 0; color: #666; font-size: 0.95rem; }
+  blockquote { background: #f5f5f7; border-left: 4px solid #6366f1; margin: 1.5em 0; padding: 10px 16px; border-radius: 4px; }
+  pre { background: #1e1e2e; color: #eee; padding: 12px; border-radius: 8px; overflow-x: auto; }
+  code { background: rgba(99,102,241,0.1); padding: 2px 5px; border-radius: 4px; }
+  footer { margin-top: 60px; color: #999; font-size: 0.85rem; text-align: center; }
+</style>
+</head>
+<body>
+<header><a href="../index.html">AI・Codex・Claude活用ラボ</a></header>
+<h1>AI自動化で定時で帰って、自動化で稼ぐ！</h1><div class='meta'>2026-12-15</div><h2>会社員×副業の現状と自動化の必要性</h2>
+<p>平日は定時後の2時間しか触れないので、副業は定時を守りつつも少しでも生産性を上げることを考えるようになりました。そんな中、AI自動化という手法が注目を集めています。クラウドCodeとCodexを駆使して、業務を自動化し、定時で帰れる環境を作り上げました。</p>
+<h2>プロンプト設計のコツと Claude Code と Codex の使い分け</h2>
+<h3>プロンプト設計の重要性</h3>
+<p>まず、AIが正しく理解し、意図したコードを生成するためには、プロフェッショナルなプロンプト設計が不可欠です。具体的な要求や状況を詳細に説明し、必要に応じて例示を提供しましょう。</p>
+<h3>クラウドCodeとCodexの違い</h3>
+<p>次に、Claude CodeとCodexの使い分けについて言及します。Anthropicが開発したクラウドCodeは自然言語によるコード生成が得意ですが、CodexはOpenAI製で汎用的なテキスト生成を得意としています。それぞれの長所を理解し、適材適所で活用することが肝心です。</p>
+<h2>AI自動化におけるセキュリティと注意点</h2>
+<h3>セキュリティの重要性</h3>
+<p>AI自動化ではセキュリティが非常に重要です。特に機密情報の処理や外部との通信をする際は、適切な認証と暗号化を行うことを忘れないでください。</p>
+<h3>注意点</h3>
+<p>また、AIの誤解や不適切な提案によるリスクにも注意が必要です。定期的な検証とレビューを実施し、適切な監視体制を構築することが求められます。</p>
+<h2>実践例：自動化スクリプトの作成</h2>
+<h3>手順</h3>
+<ol>
+<li>目的を明確にし、必要な機能をリストアップします。</li>
+<li>その機能に対する具体的なプロンプトを作成します。</li>
+<li>プロンプトをClaude CodeやCodexに投げ、生成されたコードを確認します。</li>
+<li>必要に応じて修正を行い、最終的な自動化スクリプトを作成します。</li>
+</ol>
+<h3>実践的なコード例</h3>
+<pre><code class="language-bash">#!/bin/bash
+# プロンプトの作成
+prompt=&quot;PythonでCSVファイルからデータを読み込んでDBにインポートするスクリプトを作成してください。&quot;
+# Claude Codeにプロンプトを投げてコードを得る
+code=$(curl -s &quot;https://api.clouddcode.com/generate&quot; -H &quot;Content-Type: application/json&quot; -d &quot;{\&quot;prompt\&quot;: \&quot;$prompt\&quot;}&quot;)
+# コードを確認し修正
+echo &quot;$code&quot; | python3
+</code></pre>
+<h2>まとめ</h2>
+<p>定時で帰って、自動化で稼ぐ。これこそがAI自動化の真髄です。Claude CodeとCodexを使い分けることで、効率的な自動化が実現します。ただし、セキュリティと注意点を常に頭に置き、安全かつ効率的に取り組んでください。
+定時で帰って、自動化で稼ぐ！</p>
+<blockquote>
+<p>自社の業務自動化・AI導入のご相談はお気軽にどうぞ → <a href="https://note.com/fire154154154">https://note.com/fire154154154</a></p>
+</blockquote>
+<footer>&copy; AI・Codex・Claude活用ラボ</footer>
+</body>
+</html>
