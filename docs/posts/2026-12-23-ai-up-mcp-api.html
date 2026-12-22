@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIツール連携で生産性UP！MCP・API連携の実践テクニック | AI・Codex・Claude活用ラボ</title>
+<meta name="description" content="AIツールを効果的に連携させ、業務効率化を最大化する方法を解説します。">
+<!-- AdSense未設定: .env の ADSENSE_CLIENT_ID を設定すると自動で挿入されます -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; line-height: 1.8; }
+  header { margin-bottom: 32px; }
+  header a { text-decoration: none; color: inherit; font-weight: 700; font-size: 1.3rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-left: 4px solid #6366f1; padding-left: 10px; }
+  .meta { color: #888; font-size: 0.9rem; margin-bottom: 1.5em; }
+  .card { display: block; padding: 16px 0; border-bottom: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .card h2 { margin: 0 0 6px; border: none; padding: 0; font-size: 1.15rem; }
+  .card p { margin: 0; color: #666; font-size: 0.95rem; }
+  blockquote { background: #f5f5f7; border-left: 4px solid #6366f1; margin: 1.5em 0; padding: 10px 16px; border-radius: 4px; }
+  pre { background: #1e1e2e; color: #eee; padding: 12px; border-radius: 8px; overflow-x: auto; }
+  code { background: rgba(99,102,241,0.1); padding: 2px 5px; border-radius: 4px; }
+  footer { margin-top: 60px; color: #999; font-size: 0.85rem; text-align: center; }
+</style>
+</head>
+<body>
+<header><a href="../index.html">AI・Codex・Claude活用ラボ</a></header>
+<h1>AIツール連携で生産性UP！MCP・API連携の実践テクニック</h1><div class='meta'>2026-12-23</div><h2>はじめに</h2>
+<p>正直に言うと、会社員としての生活は忙しく、平日は定時後の2時間しか触れないので、副業としてAI自動化に取り組むのは大変です。Claude Code と Codex のようなAIツールを活用することで、自分の業務効率を大幅に上げることができるのです。</p>
+<h2>Claude CodeとCodexの違い</h2>
+<p>結論から言うと、Claude Code は Anthropic 社が開発したAIコーディングツールで、Codex は OpenAI が開発したAIコーディングツールです。両ツールは別々の会社の製品なので、互換性が低いのが特徴です。</p>
+<h2>API連携の重要性</h2>
+<p>AIツール同士の連携、つまりAPI連携が生産性向上に大きな役割を果たします。例えば、Claude Code が生成したコードを Codex が評価し、改良するというような流れが実現できれば、作業の効率化は一層のものとなります。</p>
+<h2>API連携の実践例</h2>
+<p>具体的には、Claude Code から生成されたコードをCodex APIに送り、その結果を元に改善点を見つけ出します。以下にその一例を示します。</p>
+<pre><code class="language-python"># まずClaude Code から生成されたコード
+def example_function():
+    return &quot;これはClaude Code から生成されたコードです。&quot;
+# それを Codex API に送る
+import requests
+response = requests.post(&quot;https://api.coder.com/evaluate&quot;, json={&quot;code&quot;: example_function.__code__.co_code})
+# 受け取った結果を元に改善
+if response.status_code == 200:
+    improved_code = response.json()[&quot;improved_code&quot;]
+    print(improved_code)
+else:
+    print(&quot;エラーが発生しました。&quot;)
+</code></pre>
+<h2>注意点とセキュリティ</h2>
+<p>API連携を行う際は、セキュリティが非常に重要です。APIキーを適切に管理し、無駄なアクセスを防ぐことが求められます。また、送られるデータは適切な範囲に限定し、個人情報の漏洩を防ぐことも忘れてはなりません。</p>
+<h2>まとめ</h2>
+<p>定時で帰って、自動化で稼ぐ。AIツール同士の連携は、業務効率化に大きく貢献します。Claude Code と Codex のAPI連携を実践することで、自分の作業をより効率的にすることができます。</p>
+<blockquote>
+<p>自社の業務自動化・AI導入のご相談はお気軽にどうぞ → <a href="https://note.com/fire154154154">https://note.com/fire154154154</a></p>
+</blockquote>
+<footer>&copy; AI・Codex・Claude活用ラボ</footer>
+</body>
+</html>
