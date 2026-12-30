@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacでのAI開発環境構築 | AI・Codex・Claude活用ラボ</title>
+<meta name="description" content="会社員が副業でAI自動化に取り組むためのMac環境設定。Claude CodeとCodexの違いも解説。">
+<!-- AdSense未設定: .env の ADSENSE_CLIENT_ID を設定すると自動で挿入されます -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; line-height: 1.8; }
+  header { margin-bottom: 32px; }
+  header a { text-decoration: none; color: inherit; font-weight: 700; font-size: 1.3rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-left: 4px solid #6366f1; padding-left: 10px; }
+  .meta { color: #888; font-size: 0.9rem; margin-bottom: 1.5em; }
+  .card { display: block; padding: 16px 0; border-bottom: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .card h2 { margin: 0 0 6px; border: none; padding: 0; font-size: 1.15rem; }
+  .card p { margin: 0; color: #666; font-size: 0.95rem; }
+  blockquote { background: #f5f5f7; border-left: 4px solid #6366f1; margin: 1.5em 0; padding: 10px 16px; border-radius: 4px; }
+  pre { background: #1e1e2e; color: #eee; padding: 12px; border-radius: 8px; overflow-x: auto; }
+  code { background: rgba(99,102,241,0.1); padding: 2px 5px; border-radius: 4px; }
+  footer { margin-top: 60px; color: #999; font-size: 0.85rem; text-align: center; }
+</style>
+</head>
+<body>
+<header><a href="../index.html">AI・Codex・Claude活用ラボ</a></header>
+<h1>MacでのAI開発環境構築</h1><div class='meta'>2026-12-31</div><h2>平日は定時後の2時間しか触れないので、AI開発環境を効率的に整えることが大切です</h2>
+<h3>まず始めに、なぜMacを使うのか</h3>
+<p>Macはその使いやすさとパワフルな性能で人気があり、AI開発には最適な環境と言えます。特にPythonやJupyter Notebookを使う際は、Macの图形的表示機能が活きてきます。会社にバレない範囲で副業を始めたいなら、Macはその方面でも助けてくれるでしょう。</p>
+<h3>必要なソフトウェアのインストール</h3>
+<h4>1. Homebrewのインストール</h4>
+<p>HomebrewはMacのパッケージ管理ツールで、新しいソフトウェアを迅速にインストールできます。まずはHomebrewをインストールしましょう。</p>
+<pre><code class="language-bash">/bin/bash -c &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)&quot;
+</code></pre>
+<h4>2. Anacondaのインストール</h4>
+<p>AnacondaはPythonの環境管理ツールで、複数のプロジェクト間で異なるPythonバージョンやライブラリを使うことができます。</p>
+<pre><code class="language-bash">brew install anaconda
+</code></pre>
+<p>その後、Anacondaのセットアップを行います。</p>
+<h3>AI開発環境の具体的な構築手順</h3>
+<h4>1. Pythonのインストール</h4>
+<p>Anacondaを使用することで、Pythonだけでなくその他の科学技術ライブラリも簡単に管理できます。</p>
+<pre><code class="language-bash">conda create --name ai_env python=3.9
+conda activate ai_env
+</code></pre>
+<h4>2. 必要なライブラリのインストール</h4>
+<p>AI開発には以下のライブラリが必要です。</p>
+<pre><code class="language-bash">conda install -c conda-forge tensorflow scikit-learn jupyter
+</code></pre>
+<h4>3. Jupyter Notebookの起動</h4>
+<p>Pythonの環境が整った次は、Jupyter Notebookを使ってコードを実行しましょう。</p>
+<pre><code class="language-bash">jupyter notebook
+</code></pre>
+<p>これでブラウザ上でJupyter Notebookが起動し、AI開発の手がかりが得られるはずです。</p>
+<h3>Claude CodeとCodexの使い分け</h3>
+<p>Claude CodeはAnthropicが提供するAIコーディングツールで、Codexとは異なる機能を持つため、使い分けが重要です。</p>
+<h4>1. Claude Codeの特徴</h4>
+<p>Claude Codeはコード生成だけでなく、コードレビューも可能で、自然言語による対話形式で進めることが可能です。</p>
+<h4>2. Codexの特徴</h4>
+<p>CodexはOpenAIが提供するAIコーディングツールで、主にコード生成に焦点を当てています。</p>
+<h4>3. 使用例</h4>
+<pre><code class="language-python"># クラウドコードを使用した例
+# クラウドコードが生成したコードをレビューする
+</code></pre>
+<h3>結論から言うと、Claude CodeとCodexは別々の会社の製品で、使い分けることが重要です</h3>
+<p>Claude Codeはコードレビュー機能が豊富で、Codexはコード生成に優れています。自分の目的に合わせて使い分けることが肝心です。</p>
+<h3>定時で帰って、自動化で稼ぐ。</h3>
+<p>定時で帰って、副業で自動化で稼ぐ。それが私の目標です。AI開発環境を整えて、定時で帰ることができれば、その分の時間を自由に使いましょう。</p>
+<blockquote>
+<p>自社の業務自動化・AI導入のご相談はお気軽にどうぞ → <a href="https://note.com/fire154154154">https://note.com/fire154154154</a></p>
+</blockquote>
+<footer>&copy; AI・Codex・Claude活用ラボ</footer>
+</body>
+</html>
