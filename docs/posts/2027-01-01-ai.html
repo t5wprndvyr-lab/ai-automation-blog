@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI自動化におけるセキュリティと注意点 | AI・Codex・Claude活用ラボ</title>
+<meta name="description" content="AI自動化で定時で帰って、自動化で稼ぐための重要なセキュリティ面と注意点を語ります。">
+<!-- AdSense未設定: .env の ADSENSE_CLIENT_ID を設定すると自動で挿入されます -->
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; line-height: 1.8; }
+  header { margin-bottom: 32px; }
+  header a { text-decoration: none; color: inherit; font-weight: 700; font-size: 1.3rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-left: 4px solid #6366f1; padding-left: 10px; }
+  .meta { color: #888; font-size: 0.9rem; margin-bottom: 1.5em; }
+  .card { display: block; padding: 16px 0; border-bottom: 1px solid #e5e5e5; text-decoration: none; color: inherit; }
+  .card h2 { margin: 0 0 6px; border: none; padding: 0; font-size: 1.15rem; }
+  .card p { margin: 0; color: #666; font-size: 0.95rem; }
+  blockquote { background: #f5f5f7; border-left: 4px solid #6366f1; margin: 1.5em 0; padding: 10px 16px; border-radius: 4px; }
+  pre { background: #1e1e2e; color: #eee; padding: 12px; border-radius: 8px; overflow-x: auto; }
+  code { background: rgba(99,102,241,0.1); padding: 2px 5px; border-radius: 4px; }
+  footer { margin-top: 60px; color: #999; font-size: 0.85rem; text-align: center; }
+</style>
+</head>
+<body>
+<header><a href="../index.html">AI・Codex・Claude活用ラボ</a></header>
+<h1>AI自動化におけるセキュリティと注意点</h1><div class='meta'>2027-01-01</div><h2>はじめに</h2>
+<p>平日は定時後の2時間しか触れないので、副業でのAI自動化には限界があります。しかし、副業勢の先輩として、その限られた時間でも効率的に成果を出すためには、セキュリティ面での注意が必要です。それでは、AI自動化におけるセキュリティと注意点について、自分の経験を交えて語りましょう。</p>
+<h2>セキュリティの重要性</h2>
+<p>AI自動化は多くの業務を効率化しますが、それとともに重要なのはセキュリティです。情報漏洩や不正アクセスは、副業でも本業でも大きなリスクです。特にクラウドCodeやCodexを利用すると、APIキーなどの秘密情報を管理する必要があります。これらの情報が漏洩すると、最悪の場合、会社のサーバーに不正アクセスされる可能性もあります。</p>
+<h2>APIキーの管理</h2>
+<p>APIキーの管理は最も重要なセキュリティ対策の一つです。Claude CodeやCodexは各自のアカウントに紐づくAPIキーが必要です。このAPIキーは絶対に漏洩させないようにするため、環境変数や.envファイルに保存します。</p>
+<pre><code class="language-bash"># .envファイルのサンプル
+CLAUDE_CODE_API_KEY=your-api-key
+CODEX_API_KEY=your-api-key
+</code></pre>
+<p>これらのAPIキーは、<code>echo $CLAUDE_CODE_API_KEY</code> と <code>echo $CODEX_API_KEY</code> というコマンドで参照できます。具体的なAPIキーは表示せず、常に環境変数として扱います。</p>
+<h2>SSHキーの管理</h2>
+<p>また、SSHキーの管理も重要です。自動化スクリプトをリモートサーバーで実行する場合、SSHキーが必要になります。SSHキーは絶対に共有しないようにし、各ユーザーごとに一意のキーを作成します。</p>
+<pre><code class="language-bash"># SSHキー生成
+ssh-keygen -t rsa -b 4096 -C &quot;your_email@example.com&quot;
+</code></pre>
+<p>生成されたキーは、リモートサーバーに追加します。</p>
+<h2>セキュリティチェックリスト</h2>
+<p>以下に、AI自動化におけるセキュリティチェックリストを示します。
+- APIキーは環境変数に保存する
+- SSHキーは一意のものを作成する
+- 秘密情報は絶対に共有しない
+- 定期的にセキュリティ更新を確認する
+- 不正アクセスの監視を行っておく
+これらのチェックリストを踏まえ、AI自動化を進めることが重要です。</p>
+<h2>結論から言うと、セキュリティ対策は必須です</h2>
+<p>正直に言うと、セキュリティ面での対策が不十分だと、副業も本業も危険です。AI自動化を進めるにあたっては、セキュリティ対策を最優先に考えることが大切です。
+定時で帰って、自動化で稼ぐ。</p>
+<blockquote>
+<p>自社の業務自動化・AI導入のご相談はお気軽にどうぞ → <a href="https://note.com/fire154154154">https://note.com/fire154154154</a></p>
+</blockquote>
+<footer>&copy; AI・Codex・Claude活用ラボ</footer>
+</body>
+</html>
